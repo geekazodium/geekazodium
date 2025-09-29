@@ -1,4 +1,4 @@
 - 👋 Hi, I’m @geekazodium
 - 👀 I’m interested in game dev and everything godot
-- my pronouns are she/her #translivesmatter
+- my pronouns are she/they #translivesmatter
 - Busy with a bunch of coding projects now, how did this happen-
